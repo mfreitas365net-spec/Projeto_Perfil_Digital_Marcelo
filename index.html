@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <!-- Metas essenciais -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Metas informativas -->
+    <meta name="description" content="Projeto inicial de HTML — Minha Página Pro">
+    <meta name="author" content="Seu Nome">
+    <meta name="theme-color" content="#0ea5e9">
+    <!-- Title (apelido da aba) -->
+    <title>Minha Página Pro — Seu Nome</title>
+    <!-- (Opcional) CSS externo poderia ser linkado aqui -->
+    <!-- <link rel="stylesheet" href="css/estilos.css"> -->
+  </head>
+  <!-- BODY: conteúdo visível + atributos globais -->
+  <body class="tema-claro" data-autor="Seu Nome">
+    <!-- Comentário: seção de boas-vindas -->
+    <header>
+      <h1>Bem-vindo(a) à Minha Página Pro</h1>
+      <p>Este é o projeto base da aula de HTML (LIMA).</p>
+    </header>
+    <!-- Conteúdo principal -->
+    <main>
+      <!-- Comentário: bloco de apresentação -->
+      <section aria-labelledby="sobre-titulo">
+        <h2 id="sobre-titulo">Sobre mim</h2>
+        <p>Sou estudante de Desenvolvimento de Sistemas. Curto HTML, CSS e JS.</p>
+        <!-- TODO: otimizar imagem antes de publicar -->
+        <figure>
+          <img src="img/foto-perfil.jpg" alt="Foto de perfil do autor" width="180">
+          <figcaption>Foto de perfil — substitua pelo seu arquivo.</figcaption>
+        </figure>
+      </section>
+      <!-- Comentário: links úteis -->
+      <section aria-labelledby="links-titulo">
+        <h2 id="links-titulo">Links úteis</h2>
+        <ul>
+          <li>HTML semântico</li>
+          <li>Validação W3C</li>
+          <li>Acessibilidade básica</li>
+        </ul>
+        <p>
+          <a href="https://www.exemplo.com" title="Visite meu site!" target="_blank" rel="noopener">
+            Meu site (abre em nova aba)
+          </a>
+        </p>
+      </section>
+    </main>
+    <!-- Rodapé -->
+    <footer>
+      <p>&copy; <span data-field="autor">Seu Nome</span> — 2025. Todos os direitos reservados.</p>
+      <!-- Comentário: mantenha créditos e ano atualizados -->
+    </footer>
+  </body>
+</html>
+
